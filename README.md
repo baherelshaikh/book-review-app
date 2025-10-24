@@ -1,4 +1,3 @@
-readme_content = """
 # 📚 Online Book Review Application
 
 A RESTful API built with **Node.js** and **Express.js** that allows users to browse books, register/login, and manage book reviews securely.
