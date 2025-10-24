@@ -1,0 +1,26 @@
+[
+  {
+    "isbn": "1234567890",
+    "title": "Node.js Basics",
+    "author": "John Doe",
+    "reviews": []
+  },
+  {
+    "isbn": "0987654321",
+    "title": "Express.js Guide",
+    "author": "Jane Smith",
+    "reviews": []
+  },
+  {
+    "isbn": "1122334455",
+    "title": "JavaScript Mastery",
+    "author": "Alice Johnson",
+    "reviews": []
+  },
+  {
+    "isbn": "6677889900",
+    "title": "Full Stack Development",
+    "author": "Bob Lee",
+    "reviews": []
+  }
+]
